@@ -53,7 +53,7 @@ The closest point is found by minimising `‖B(t) - q‖` over `t ∈ [0, 1]` us
 ```
 Bridgestone/
 ├── Adebanji_Bridgestone.ipynb                        # Bézier closest-point utility
-└── Deepcopy Function Efficiency Improvement.pdf      # Internship presentation (20 slides)
+└── Deepcopy Function Efficiency Improvement.pdf      # Internship presentation (38 slides)
 ```
 
 *Note: the proprietary Bridgestone simulation codebase (`GeometryMap`, `GenericTAM`, etc.) is not included in this repository.*
